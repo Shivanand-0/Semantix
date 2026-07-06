@@ -25,5 +25,5 @@ A natural language search application that retrieves documents based on their **
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
-cd YOUR_REPO_NAME
+git clone https://github.com/Shivanand-0/Semantix
+cd Semantix
